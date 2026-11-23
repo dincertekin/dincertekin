@@ -1,32 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <img src="assets/terminal-light.svg" alt="Terminal window showing: Dinçer Tekin, Computer Engineering student and software developer. Projects: Reclaimer, data recovery for macOS, Windows and Linux (Rust); Bloogla, self-hosted blog engine (Rust); pass1, zero-knowledge password manager (TypeScript); theme-switcher, sunrise/sunset dark mode for Windows (Rust); Alaz, x86_64 hobby operating system (C, Assembly). Languages: Rust, TypeScript, Python, C, C#. Focus: security, systems programming, web apps. Teaching: YouTube programming courses, 5,000+ subscribers. Open to internships and junior software and security engineer roles.">
-</picture>
+## Dinçer Tekin <sub>(ˈdinˈdʒeɾ ˈteːkin)</sub>
 
-Computer Engineering student and software developer. Open to internships and junior software or security engineer roles.
+Software engineer building full-stack web, desktop and mobile apps, with a strong focus on security. I also teach software development on [YouTube](https://youtube.com/@dincertekin).
 
-[Email](mailto:dincertekinbusiness@gmail.com) · [Resume (PDF)](https://dincertekin.com/resume.pdf) · [LinkedIn](https://linkedin.com/in/dincertekin) · [Website](https://dincertekin.com) · [YouTube](https://youtube.com/@dincertekin)
+- 🔭 Building my own projects and **open to software engineering and security roles**
+- 🌱 Practicing penetration testing on TryHackMe and Hack The Box, and learning applied AI
+- 📫 dincertekinbusiness@gmail.com · [LinkedIn](https://linkedin.com/in/dincertekin) · [dincertekin.com](https://dincertekin.com)
 
-## Projects
+### Tech
 
-| Project | Description | Stack |
-|---|---|---|
-| [Reclaimer](https://github.com/dincertekin/reclaimer) | Data recovery app for macOS, Windows and Linux. Recovers deleted files from FAT, exFAT and NTFS drives, SD cards, disk images and phones. | Rust, egui |
-| [Bloogla](https://github.com/dincertekin/bloogla) | Self-hosted blog engine shipped as a single binary, with an admin panel, themes, automatic HTTPS, backups and WordPress import. | Rust, axum, SQLite, htmx |
-| [pass1](https://github.com/dincertekin/pass1) | Zero-knowledge password manager. Vaults are encrypted in the browser; the server stores only ciphertext. Includes a threat model and security review. | TypeScript, React, Fastify, PostgreSQL |
-| [theme-switcher](https://github.com/dincertekin/theme-switcher) | Switches Windows between light and dark mode at local sunrise and sunset. | Rust, Win32 API |
-| [Alaz](https://github.com/dincertekin/alaz) | x86_64 hobby operating system written from scratch, including the bootloader. | C, x86 Assembly |
+<img src="https://skillicons.dev/icons?i=c,rust,java,php,ts,js,python,react,electron,tailwind,nodejs,express,flask,mysql,postgres,redis,sqlite,docker,git,linux" />
 
-Other projects: [caffeinate-windows](https://github.com/dincertekin/caffeinate-windows), [dtop](https://github.com/dincertekin/dtop), [mailogle](https://github.com/dincertekin/mailogle), [passdict](https://github.com/dincertekin/passdict), [croovy](https://github.com/dincertekin/croovy).
+**Languages:** C, Rust, Java, PHP, TypeScript/JavaScript, Python  
+**Frontend:** React & React Native, Electron, Tailwind CSS  
+**Backend:** Node.js, Express, Flask, Socket.io  
+**Data:** MySQL, PostgreSQL, Redis, SQLite  
+**Security & Tools:** Burp Suite, Wireshark, Metasploit, Docker, Git, Linux
 
-## Skills
+### Featured projects
 
-- **Languages:** Rust, C, C#, Java, Python, JavaScript, TypeScript, PHP, x86_64 Assembly
-- **Web and databases:** React, Svelte, Express, Fastify, .NET, PostgreSQL, MySQL, SQLite, Redis
-- **Security:** Burp Suite, Metasploit, Wireshark, Kali Linux, OSINT, applied cryptography, threat modeling
-- **Practice platforms:** TryHackMe, Hack The Box
-- **Tools and systems:** Git, Docker, Linux (Arch, NixOS), Win32 API, file systems (FAT, exFAT, NTFS)
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [pass1](https://github.com/dincertekin/pass1) | Zero-knowledge password manager. End-to-end encrypted with Argon2 and AES-GCM | TypeScript, React |
+| [bloogla](https://github.com/dincertekin/bloogla) | Lightweight WordPress alternative that runs as one binary | Rust, SQLite |
+| [reclaimer](https://github.com/dincertekin/reclaimer) | Recovers deleted files from SD cards, USB drives, disks and phones | Rust |
+| [croovy](https://github.com/dincertekin/croovy) | Search engine with its own crawler | Python, Flask, Vue, Redis |
+| [mailogle](https://github.com/dincertekin/mailogle) | OSINT tool that finds which sites an email address is registered on | Python |
+| [alaz](https://github.com/dincertekin/alaz) | Operating system written from scratch | Assembly, C |
 
-## Teaching
-
-I teach programming in Turkish on [YouTube](https://youtube.com/@dincertekin) (5,000+ subscribers). Course code: [Python](https://github.com/dincertekin/youtube-python-dersleri), [C#](https://github.com/dincertekin/youtube-csharp-dersleri).
+<sub>Like my work? [Buy me a coffee](https://www.buymeacoffee.com/dincertekin).</sub>
