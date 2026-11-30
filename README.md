@@ -2,9 +2,9 @@
 
 Software engineer building full-stack web, desktop and mobile apps, with a strong focus on security. I also teach software development on [YouTube](https://youtube.com/@dincertekin).
 
-- 🔭 Building my own projects and **open to software engineering and security roles**
-- 🌱 Practicing penetration testing on TryHackMe and Hack The Box, and learning applied AI
-- 📫 dincertekinbusiness@gmail.com · [LinkedIn](https://linkedin.com/in/dincertekin) · [dincertekin.com](https://dincertekin.com)
+🔭 Building my own projects and **open to software engineering and security roles**  
+🌱 Practicing penetration testing on TryHackMe and Hack The Box, and learning applied AI  
+📫 dincertekinbusiness@gmail.com · [LinkedIn](https://linkedin.com/in/dincertekin) · [dincertekin.com](https://dincertekin.com)
 
 ### Tech
 
